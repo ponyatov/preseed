@@ -2,17 +2,17 @@ include mk/var.mk
 include mk/version.mk
 include mk/dir.mk
 include mk/tool.mk
+include mk/pkg.mk
+include mk/all.mk
+include mk/doc.mk
 include mk/ref.mk
 include mk/gz.mk
 include mk/install.mk
+include mk/sync.mk
 
 # include mk/linux.mk
 # include mk/cross.mk
-# include mk/all.mk
 # include mk/net.mk
-# include mk/sync.mk
-# include mk/pkg.mk
-# include mk/doc.mk
 # include mk/dotnet.mk
 # include mk/format.mk
 # include mk/llvm.mk
