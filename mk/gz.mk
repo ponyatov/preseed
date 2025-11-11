@@ -1,1 +1,1 @@
-GZ += $(ISO)
+GZ += $(NETINST)

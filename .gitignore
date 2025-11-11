@@ -1,4 +1,6 @@
 *~
 *.swp
 *.log
+iso/
+root/
 !.gitignore
